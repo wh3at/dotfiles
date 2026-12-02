@@ -31,6 +31,11 @@
     "baseDelayMs": 3000
   },
   "subagents": {
+    "modelScope": {
+      "enforce": true,
+      "strict": true,
+      "allow": ["openai-codex/*"]
+    },
     "defaultModel": "openai-codex/gpt-6.1-terra:xhigh",
     "agentOverrides": {
       "scout": {
