@@ -23,8 +23,9 @@ vhs = "0.12"
 "aqua:Aloxaf/silicon" = "0.5.2"
 herdr = "latest"
 uv = "latest"
-"github:woodpecker-ci/woodpecker" = "3.20.1"
+"github:woodpecker-ci/woodpecker" = "3.21.0"
 "npm:wrangler" = "4"
+"github:wh3at/vlint" = "1.1.0"
 
 [tools."http:dagger"]
 version = "latest"

@@ -4,7 +4,7 @@
   "tuiMode": "regular",
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-6.2-sol",
-  "defaultThinkingLevel": "medium",
+  "defaultThinkingLevel": "high",
   "defaultTools": [
     "+codemode"
   ],
