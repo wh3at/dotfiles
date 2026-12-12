@@ -1,5 +1,7 @@
 {
-  "lastChangelogVersion": "1.4.0",
+  "collapseChangelog": true,
+  "quietStartup": true,
+  "lastChangelogVersion": "1.10.0",
   "theme": "dark",
   "tuiMode": "regular",
   "defaultProvider": "openai-codex",
@@ -34,7 +36,9 @@
     "modelScope": {
       "enforce": true,
       "strict": true,
-      "allow": ["openai-codex/*"]
+      "allow": [
+        "openai-codex/*"
+      ]
     },
     "defaultModel": "openai-codex/gpt-6.1-terra:xhigh",
     "agentOverrides": {
@@ -60,11 +64,19 @@
       }
     }
   },
-  "collapseChangelog": true,
   "deviceId": "fc30dc3f-ae20-449e-91e7-35dfd098a15f",
   "extensions": [
     "-builtin:mcp",
     "-builtin:codemode"
   ],
-  "hideThinkingBlock": true
+  "hideThinkingBlock": true,
+  "extensionChangelogVersions": {
+    "{\"source\":\"git:github.com/wh3at/pi-subagents\",\"scope\":\"user\"}": "0.89.1",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
+    "{\"source\":\"npm:pi-session-only-model\",\"scope\":\"user\"}": "0.2.5",
+    "{\"source\":\"npm:pi-fast\",\"scope\":\"user\"}": "0.4.3",
+    "{\"source\":\"npm:pi-cached-compaction\",\"scope\":\"user\"}": "0.2.0",
+    "{\"source\":\"git:github.com/championswimmer/pi-context-usage\",\"scope\":\"user\"}": "2.1.1"
+  }
 }
