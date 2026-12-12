@@ -5,8 +5,8 @@
   "theme": "dark",
   "tuiMode": "regular",
   "defaultProvider": "openai-codex",
-  "defaultModel": "gpt-6.3-astra",
-  "defaultThinkingLevel": "medium",
+  "defaultModel": "gpt-6.2-sol",
+  "defaultThinkingLevel": "high",
   "defaultTools": [
     "+codemode"
   ],
@@ -55,11 +55,11 @@
         "thinking": "xhigh"
       },
       "reviewer": {
-        "model": "gpt-6.3-astra",
+        "model": "gpt-6-astra",
         "thinking": "high"
       },
       "oracle": {
-        "model": "gpt-6.3-astra",
+        "model": "gpt-6.2-astra",
         "thinking": "high"
       }
     }
